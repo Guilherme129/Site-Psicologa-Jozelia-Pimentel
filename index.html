@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psicóloga Jozelia Sales Pimentel | Essencial Psicologia – Goiânia</title>
+<meta name="description" content="Psicoterapia em Terapia Cognitivo-Comportamental (TCC) com a psicóloga Jozelia Sales Pimentel – CRP 09/4407. Atendimento no Setor Central, Goiânia - GO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --escuro:#293640;
+    --primaria:#354E63;
+    --media:#7895AA;
+    --clara:#DCE6ED;
+    --fundo:#F5F7FA;
+    --branco:#ffffff;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Montserrat', Arial, sans-serif;
+    --raio:18px;
+    --sombra:0 12px 40px rgba(41,54,64,.10);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--escuro);background:var(--fundo);line-height:1.7;font-size:16px}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .container{width:min(1160px,92%);margin:0 auto}
+  section{padding:96px 0}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;color:var(--primaria)}
+  h2{font-size:clamp(2rem,4vw,2.9rem)}
+  h2 em{font-style:italic;color:var(--media)}
+  .rotulo{display:inline-block;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--media);font-weight:600;margin-bottom:14px}
+  .centro{text-align:center}
+  .intro{max-width:680px;margin:18px auto 0;color:#4d5f6d}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--primaria);color:#fff;padding:15px 32px;border-radius:50px;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;transition:.3s;border:2px solid var(--primaria)}
+  .btn:hover{background:var(--escuro);border-color:var(--escuro);transform:translateY(-2px)}
+  .btn svg{width:18px;height:18px;fill:currentColor}
+  .btn-contorno{background:transparent;color:var(--primaria)}
+  .btn-contorno:hover{color:#fff}
+
+  /* Barra superior */
+  .topo{background:var(--escuro);color:var(--clara);font-size:.8rem}
+  .topo .container{display:flex;justify-content:space-between;align-items:center;padding:8px 0;gap:12px;flex-wrap:wrap}
+  .topo-links{display:flex;gap:18px}
+  .topo a{display:flex;align-items:center;gap:6px;opacity:.9}
+  .topo a:hover{opacity:1;color:#fff}
+  .topo svg{width:15px;height:15px;fill:currentColor}
+
+  /* Cabeçalho */
+  header{position:sticky;top:0;z-index:50;background:rgba(245,247,250,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--clara)}
+  header .container{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .logo{display:flex;flex-direction:column;line-height:1.1}
+  .logo strong{font-family:var(--serif);font-size:1.55rem;color:var(--primaria);font-weight:700}
+  .logo span{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--media)}
+  nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+  nav a{font-size:.85rem;font-weight:500;color:var(--escuro);position:relative}
+  nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--media);transition:.3s}
+  nav a:hover::after{width:100%}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:6px}
+  .menu-btn span{display:block;width:26px;height:2px;background:var(--primaria);margin:6px 0;transition:.3s}
+
+  /* Hero */
+  .hero{padding:80px 0 100px;background:linear-gradient(135deg,var(--fundo) 0%,var(--clara) 100%);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(120,149,170,.15);right:-160px;top:-160px}
+  .hero .container{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative}
+  .hero h1{font-size:clamp(2.4rem,5vw,3.8rem);margin-bottom:22px}
+  .hero h1 em{color:var(--media)}
+  .hero p.sub{font-size:1.05rem;color:#4d5f6d;max-width:540px;margin-bottom:34px}
+  .hero .crp{margin-top:26px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--media);font-weight:600}
+  .hero-foto{position:relative}
+  .hero-foto .moldura{border-radius:220px 220px var(--raio) var(--raio);overflow:hidden;aspect-ratio:4/5;background:var(--media);box-shadow:var(--sombra)}
+  .hero-foto img{width:100%;height:100%;object-fit:cover}
+  .selo-google{position:absolute;left:-30px;bottom:40px;background:#fff;border-radius:14px;padding:14px 20px;box-shadow:var(--sombra);display:flex;align-items:center;gap:12px}
+  .selo-google .nota{font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--primaria)}
+  .estrelas{color:#F4B400;letter-spacing:2px;font-size:.95rem}
+  .selo-google small{display:block;font-size:.72rem;color:#6b7c88}
+
+  /* Especialidades */
+  .especialidades{background:#fff}
+  .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+  .card{background:var(--fundo);border-radius:var(--raio);padding:38px 32px;transition:.35s;border:1px solid transparent;display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--sombra);border-color:var(--clara);background:#fff}
+  .icone{width:58px;height:58px;border-radius:50%;background:var(--clara);display:grid;place-items:center;margin-bottom:22px}
+  .icone svg{width:28px;height:28px;stroke:var(--primaria);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:1.55rem;margin-bottom:10px}
+  .card p{font-size:.92rem;color:#56687a;flex:1;margin-bottom:22px}
+  .card a.link{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--primaria);display:inline-flex;align-items:center;gap:8px}
+  .card a.link:hover{color:var(--media)}
+
+  /* Depoimentos */
+  .depoimentos{background:var(--fundo)}
+  .resumo-google{display:flex;align-items:center;justify-content:center;gap:18px;margin:34px auto 0;background:#fff;width:fit-content;padding:16px 30px;border-radius:60px;box-shadow:var(--sombra);flex-wrap:wrap}
+  .resumo-google b{font-size:.85rem;letter-spacing:.14em}
+  .resumo-google small{color:#6b7c88;font-size:.8rem}
+  .g-logo{font-weight:700;font-size:1.1rem}
+  .g-logo span:nth-child(1){color:#4285F4}.g-logo span:nth-child(2){color:#EA4335}.g-logo span:nth-child(3){color:#FBBC05}.g-logo span:nth-child(4){color:#4285F4}.g-logo span:nth-child(5){color:#34A853}.g-logo span:nth-child(6){color:#EA4335}
+  .grade-dep{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:50px}
+  .dep{background:#fff;border-radius:var(--raio);padding:32px;box-shadow:0 6px 24px rgba(41,54,64,.06);position:relative}
+  .dep::before{content:"“";font-family:var(--serif);font-size:5rem;color:var(--clara);position:absolute;top:-6px;right:24px;line-height:1}
+  .dep-topo{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .avatar{width:46px;height:46px;border-radius:50%;background:var(--media);color:#fff;display:grid;place-items:center;font-weight:600}
+  .dep-topo strong{display:block;font-size:.95rem}
+  .dep p{font-size:.92rem;color:#56687a}
+
+  /* Pilares */
+  .pilares{background:var(--primaria);color:var(--clara)}
+  .pilares h2,.pilares h3{color:#fff}
+  .pilares .rotulo{color:var(--clara)}
+  .pilares .intro{color:var(--clara)}
+  .grade-pil{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:56px 0 50px}
+  .pilar{border:1px solid rgba(220,230,237,.25);border-radius:var(--raio);padding:40px 32px;text-align:center;transition:.3s}
+  .pilar:hover{background:rgba(255,255,255,.06)}
+  .pilar .num{font-family:var(--serif);font-size:3rem;color:var(--media);line-height:1;margin-bottom:12px}
+  .pilar h3{font-size:1.6rem;margin-bottom:12px}
+  .pilar p{font-size:.92rem}
+  .pilares .btn{background:#fff;color:var(--primaria);border-color:#fff}
+  .pilares .btn:hover{background:var(--clara);border-color:var(--clara)}
+
+  /* Sobre */
+  .sobre{background:#fff}
+  .sobre .container{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+  .sobre-foto{position:relative}
+  .sobre-foto .moldura{border-radius:var(--raio);overflow:hidden;aspect-ratio:4/5;background:var(--clara)}
+  .sobre-foto img{width:100%;height:100%;object-fit:cover}
+  .sobre-foto::after{content:"";position:absolute;inset:24px -24px -24px 24px;border:2px solid var(--clara);border-radius:var(--raio);z-index:-1}
+  .sobre-texto p{color:#56687a;margin-top:18px}
+  .sobre-texto .crp-box{display:flex;align-items:center;gap:14px;margin:30px 0;padding:18px 22px;background:var(--fundo);border-left:4px solid var(--media);border-radius:10px;font-size:.9rem}
+
+  /* Conteúdos */
+  .conteudos{background:var(--fundo)}
+  .grade-blog{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
+  .post{background:#fff;border-radius:var(--raio);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+  .post:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+  .post .img{aspect-ratio:16/10;background:linear-gradient(135deg,var(--media),var(--primaria));overflow:hidden}
+  .post .img img{width:100%;height:100%;object-fit:cover}
+  .post-corpo{padding:24px;display:flex;flex-direction:column;flex:1}
+  .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.14em;color:var(--media);font-weight:600}
+  .post h3{font-size:1.3rem;margin:8px 0 10px}
+  .post p{font-size:.86rem;color:#56687a;flex:1}
+  .post a{margin-top:16px;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--primaria)}
+
+  /* Instagram */
+  .insta{background:#fff;padding:80px 0}
+  .insta-box{display:flex;align-items:center;justify-content:space-between;gap:30px;background:linear-gradient(135deg,var(--clara),var(--fundo));border-radius:28px;padding:50px 56px;flex-wrap:wrap}
+  .insta-box h2{font-size:clamp(1.8rem,3.5vw,2.5rem)}
+  .insta-box p{color:#56687a;margin-top:6px}
+
+  /* Localização */
+  .local{background:var(--fundo)}
+  .local .container{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:stretch}
+  .info-lista{list-style:none;margin:30px 0}
+  .info-lista li{display:flex;gap:16px;margin-bottom:22px;align-items:flex-start}
+  .info-lista .icone{margin:0;flex-shrink:0;width:48px;height:48px}
+  .info-lista .icone svg{width:22px;height:22px}
+  .info-lista strong{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--primaria)}
+  .info-lista span{font-size:.93rem;color:#56687a}
+  .mapa{border-radius:var(--raio);overflow:hidden;min-height:400px;box-shadow:var(--sombra)}
+  .mapa iframe{width:100%;height:100%;min-height:400px;border:0}
+
+  /* CTA final */
+  .cta{background:linear-gradient(135deg,var(--primaria),var(--escuro));color:var(--clara);text-align:center;position:relative;overflow:hidden}
+  .cta::before,.cta::after{content:"";position:absolute;border-radius:50%;background:rgba(120,149,170,.18)}
+  .cta::before{width:380px;height:380px;left:-120px;bottom:-180px}
+  .cta::after{width:260px;height:260px;right:-80px;top:-100px}
+  .cta .container{position:relative;z-index:1}
+  .cta h2{color:#fff;max-width:760px;margin:0 auto 18px}
+  .cta p{max-width:600px;margin:0 auto 34px}
+  .cta .btn{background:#fff;color:var(--primaria);border-color:#fff}
+  .cta .btn:hover{background:var(--clara);border-color:var(--clara)}
+
+  /* Rodapé */
+  footer{background:var(--escuro);color:var(--clara);padding:50px 0 26px;font-size:.85rem}
+  .rodape-grade{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(220,230,237,.15)}
+  footer .logo strong{color:#fff}
+  footer h4{font-family:var(--sans);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:14px}
+  footer ul{list-style:none}
+  footer li{margin-bottom:8px;opacity:.85}
+  footer a:hover{color:#fff}
+  .copy{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;opacity:.7;font-size:.78rem}
+
+  /* WhatsApp flutuante */
+  .whats-flutuante{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:99;transition:.3s}
+  .whats-flutuante:hover{transform:scale(1.08)}
+  .whats-flutuante svg{width:32px;height:32px;fill:#fff}
+  .whats-flutuante::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;animation:pulso 2s infinite;z-index:-1}
+  @keyframes pulso{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.6);opacity:0}}
+
+  /* Animação ao rolar */
+  .revelar{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+  .revelar.visivel{opacity:1;transform:none}
+
+  /* Responsivo */
+  @media (max-width:980px){
+    .hero .container,.sobre .container,.local .container{grid-template-columns:1fr}
+    .hero-foto{max-width:440px;margin:0 auto}
+    .grade,.grade-dep,.grade-pil{grid-template-columns:1fr 1fr}
+    .grade-blog{grid-template-columns:1fr 1fr}
+    .rodape-grade{grid-template-columns:1fr 1fr}
+    .sobre-foto{max-width:440px;margin:0 auto}
+  }
+  @media (max-width:760px){
+    section{padding:70px 0}
+    .menu-btn{display:block}
+    nav{position:absolute;top:100%;left:0;right:0;background:var(--fundo);max-height:0;overflow:hidden;transition:max-height .4s;box-shadow:0 10px 20px rgba(0,0,0,.06)}
+    nav.aberto{max-height:420px}
+    nav ul{flex-direction:column;padding:20px 0 26px;gap:18px}
+    .grade,.grade-dep,.grade-pil,.grade-blog,.rodape-grade{grid-template-columns:1fr}
+    .selo-google{left:10px;bottom:16px}
+    .insta-box{padding:36px 28px}
+    .topo .end{display:none}
+    .sobre-foto::after{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- Barra superior -->
+<div class="topo">
+  <div class="container">
+    <span class="end">Edifício MinasBank – Setor Central, Goiânia - GO</span>
+    <div class="topo-links">
+      <a href="https://www.instagram.com/jozeliasalespimentel/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.1 1.4C1.3 2.7.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.2.6 2.9.3.8.7 1.5 1.4 2.1.7.7 1.3 1.1 2.1 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.3 2.9-.6.8-.3 1.5-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.1C21.3 1.3 20.7.9 19.9.6 19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
+        @jozeliasalespimentel
+      </a>
+      <a href="https://wa.me/5562991856536" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6c1.8 1 3.8 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.5z"/></svg>
+        (62) 99185-6536
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Cabeçalho -->
+<header>
+  <div class="container">
+    <a href="#inicio" class="logo">
+      <strong>Jozelia Sales Pimentel</strong>
+      <span>Essencial Psicologia</span>
+    </a>
+    <button class="menu-btn" aria-label="Abrir menu" onclick="document.querySelector('nav').classList.toggle('aberto')">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#especialidades">Especialidades</a></li>
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#conteudos">Conteúdos</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="revelar">
+      <span class="rotulo">Psicologia Clínica | Terapia Cognitivo-Comportamental</span>
+      <h1>Psicoterapia para pensar com mais clareza e <em>viver com mais leveza</em></h1>
+      <p class="sub">Acompanhamento terapêutico humanizado e baseado em evidências, para ajudar você a compreender seus pensamentos, lidar com as emoções e construir mudanças reais no seu dia a dia.</p>
+      <a href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20Jozelia!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn">
+        <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6c1.8 1 3.8 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.5z"/></svg>
+        Agendar consulta
+      </a>
+      <p class="crp">CRP 09/4407 &nbsp;|&nbsp; Atendimento em Goiânia - GO</p>
+    </div>
+    <div class="hero-foto revelar">
+      <div class="moldura">
+        <!-- Substituir pela foto da psicóloga -->
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80" alt="Psicóloga Jozelia Sales Pimentel" onerror="this.style.display='none'">
+      </div>
+      <div class="selo-google">
+        <div class="nota">5,0</div>
+        <div>
+          <div class="estrelas">★★★★★</div>
+          <small>26 avaliações no Google</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Especialidades -->
+<section class="especialidades" id="especialidades">
+  <div class="container">
+    <div class="centro revelar">
+      <span class="rotulo">Como posso ajudar</span>
+      <h2>Tratamentos <em>Especializados</em></h2>
+      <p class="intro">Através da Terapia Cognitivo-Comportamental (TCC), trabalhamos juntos para identificar padrões de pensamento e comportamento que geram sofrimento, desenvolvendo estratégias práticas para uma vida mais equilibrada.</p>
+    </div>
+    <div class="grade">
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
+        <h3>Ansiedade e Pânico</h3>
+        <p>Compreender as preocupações excessivas e as crises, aprendendo a lidar com o medo e recuperar a tranquilidade.</p>
+        <a class="link" href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20sobre%20ansiedade." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+        <h3>Depressão</h3>
+        <p>Acolhimento e estratégias para lidar com a tristeza persistente, a falta de energia e retomar o sentido da rotina.</p>
+        <a class="link" href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20sobre%20depress%C3%A3o." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+        <h3>Estresse e Burnout</h3>
+        <p>Apoio para quem vive sob pressão no trabalho, buscando equilíbrio, limites saudáveis e qualidade de vida.</p>
+        <a class="link" href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20sobre%20estresse." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c2.8 0 5 2.2 5 5"/></svg></div>
+        <h3>Relacionamentos</h3>
+        <p>Compreender conflitos afetivos, familiares e sociais, desenvolvendo uma comunicação mais assertiva.</p>
+        <a class="link" href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20sobre%20relacionamentos." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
+        <h3>Autoestima</h3>
+        <p>Fortalecer a autoconfiança e transformar crenças negativas sobre si mesmo em uma visão mais gentil e realista.</p>
+        <a class="link" href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20sobre%20autoestima." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M9.5 3a4.5 4.5 0 0 0-4.4 5.4A4 4 0 0 0 6 16h1v3a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3h1a4 4 0 0 0 .9-7.6A4.5 4.5 0 0 0 14.5 3 4.5 4.5 0 0 0 12 3.8 4.5 4.5 0 0 0 9.5 3z"/></svg></div>
+        <h3>Autoconhecimento</h3>
+        <p>Um espaço seguro para entender suas emoções, padrões de comportamento e fazer escolhas mais conscientes.</p>
+        <a class="link" href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos -->
+<section class="depoimentos" id="depoimentos">
+  <div class="container">
+    <div class="centro revelar">
+      <span class="rotulo">Depoimentos</span>
+      <h2>Histórias de <em>Transformação</em></h2>
+      <div class="resumo-google">
+        <div class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+        <b>EXCELENTE</b>
+        <span class="estrelas">★★★★★</span>
+        <small>5,0 · Com base em 26 avaliações</small>
+      </div>
+    </div>
+    <!-- SUBSTITUIR: colar aqui de 3 a 5 depoimentos reais do Google -->
+    <div class="grade-dep">
+      <div class="dep revelar">
+        <div class="dep-topo"><div class="avatar">A</div><div><strong>Nome do paciente</strong><span class="estrelas">★★★★★</span></div></div>
+        <p>[Cole aqui o texto do depoimento 1 do Google.]</p>
+      </div>
+      <div class="dep revelar">
+        <div class="dep-topo"><div class="avatar">B</div><div><strong>Nome do paciente</strong><span class="estrelas">★★★★★</span></div></div>
+        <p>[Cole aqui o texto do depoimento 2 do Google.]</p>
+      </div>
+      <div class="dep revelar">
+        <div class="dep-topo"><div class="avatar">C</div><div><strong>Nome do paciente</strong><span class="estrelas">★★★★★</span></div></div>
+        <p>[Cole aqui o texto do depoimento 3 do Google.]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pilares -->
+<section class="pilares">
+  <div class="container">
+    <div class="centro revelar">
+      <span class="rotulo">Meu jeito de atender</span>
+      <h2>Os pilares do meu atendimento</h2>
+      <p class="intro">Cada processo terapêutico é único. Por isso, o cuidado é construído a partir de três princípios fundamentais.</p>
+    </div>
+    <div class="grade-pil">
+      <div class="pilar revelar">
+        <div class="num">01</div>
+        <h3>Baseada em Evidências</h3>
+        <p>A TCC é uma das abordagens mais estudadas da psicologia, com técnicas comprovadas para promover mudanças consistentes.</p>
+      </div>
+      <div class="pilar revelar">
+        <div class="num">02</div>
+        <h3>Escuta e Acolhimento</h3>
+        <p>Um vínculo terapêutico de confiança, ética e sigilo, onde você pode falar livremente, sem julgamentos.</p>
+      </div>
+      <div class="pilar revelar">
+        <div class="num">03</div>
+        <h3>Foco em Objetivos</h3>
+        <p>Definimos metas claras juntos e acompanhamos sua evolução, com ferramentas que você leva para a vida.</p>
+      </div>
+    </div>
+    <div class="centro revelar">
+      <a href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20Jozelia!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn">Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section class="sobre" id="sobre">
+  <div class="container">
+    <div class="sobre-foto revelar">
+      <div class="moldura">
+        <!-- Substituir pela foto da psicóloga ou do consultório -->
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Consultório Essencial Psicologia" onerror="this.style.display='none'">
+      </div>
+    </div>
+    <div class="sobre-texto revelar">
+      <span class="rotulo">Sobre mim</span>
+      <h2>Uma trajetória pautada na <em>ética e na escuta humana</em></h2>
+      <p>Olá, sou Jozelia Sales Pimentel, psicóloga clínica e fundadora da Essencial Psicologia, em Goiânia. Atuo com psicoterapia na abordagem da Terapia Cognitivo-Comportamental (TCC), auxiliando pessoas a compreenderem a relação entre seus pensamentos, emoções e comportamentos.</p>
+      <p>Acredito que a terapia é um espaço de cuidado, acolhimento e transformação. Meu compromisso é oferecer um atendimento ético, sigiloso e individualizado, respeitando a história e o tempo de cada pessoa.</p>
+      <div class="crp-box">
+        <div class="icone" style="margin:0;width:44px;height:44px"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><strong>Psicóloga – CRP 09/4407</strong><br>Terapia Cognitivo-Comportamental</div>
+      </div>
+      <a href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20Jozelia!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn">Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
+<!-- Conteúdos -->
+<section class="conteudos" id="conteudos">
+  <div class="container">
+    <div class="centro revelar">
+      <span class="rotulo">Blog</span>
+      <h2>Conteúdos e <em>Reflexões</em></h2>
+      <p class="intro">Textos para compreender melhor suas emoções e cuidar da sua saúde mental.</p>
+    </div>
+    <div class="grade-blog">
+      <article class="post revelar">
+        <div class="img"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=600&q=80" alt="" onerror="this.style.display='none'"></div>
+        <div class="post-corpo">
+          <span class="tag">TCC</span>
+          <h3>O que é a Terapia Cognitivo-Comportamental?</h3>
+          <p>Entenda como funciona a abordagem e por que ela é tão eficaz.</p>
+          <a href="https://www.instagram.com/jozeliasalespimentel/" target="_blank" rel="noopener">Leia mais »</a>
+        </div>
+      </article>
+      <article class="post revelar">
+        <div class="img"><img src="https://images.unsplash.com/photo-1474418397713-7ede21d49118?auto=format&fit=crop&w=600&q=80" alt="" onerror="this.style.display='none'"></div>
+        <div class="post-corpo">
+          <span class="tag">Ansiedade</span>
+          <h3>Ansiedade: quando a mente não desacelera</h3>
+          <p>Sinais de alerta e caminhos para lidar com a preocupação excessiva.</p>
+          <a href="https://www.instagram.com/jozeliasalespimentel/" target="_blank" rel="noopener">Leia mais »</a>
+        </div>
+      </article>
+      <article class="post revelar">
+        <div class="img"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80" alt="" onerror="this.style.display='none'"></div>
+        <div class="post-corpo">
+          <span class="tag">Autocuidado</span>
+          <h3>Pensamentos automáticos e como identificá-los</h3>
+          <p>Aprenda a perceber os pensamentos que influenciam suas emoções.</p>
+          <a href="https://www.instagram.com/jozeliasalespimentel/" target="_blank" rel="noopener">Leia mais »</a>
+        </div>
+      </article>
+      <article class="post revelar">
+        <div class="img"><img src="https://images.unsplash.com/photo-1517021897933-0e0319cfbc28?auto=format&fit=crop&w=600&q=80" alt="" onerror="this.style.display='none'"></div>
+        <div class="post-corpo">
+          <span class="tag">Bem-estar</span>
+          <h3>Quando procurar um psicólogo?</h3>
+          <p>Alguns sinais de que pode ser a hora de buscar ajuda profissional.</p>
+          <a href="https://www.instagram.com/jozeliasalespimentel/" target="_blank" rel="noopener">Leia mais »</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Instagram -->
+<section class="insta">
+  <div class="container">
+    <div class="insta-box revelar">
+      <div>
+        <span class="rotulo">Instagram</span>
+        <h2>Me siga no <em>Instagram</em></h2>
+        <p>Conteúdos sobre saúde mental e bem-estar em @jozeliasalespimentel</p>
+      </div>
+      <a href="https://www.instagram.com/jozeliasalespimentel/" target="_blank" rel="noopener" class="btn">Seguir no Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- Localização / Contato -->
+<section class="local" id="contato">
+  <div class="container">
+    <div class="revelar">
+      <span class="rotulo">Contato</span>
+      <h2>Onde me <em>encontrar</em></h2>
+      <ul class="info-lista">
+        <li>
+          <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <div><strong>Endereço</strong><span>Edifício MinasBank – Av. Goiás, Nº 606, Qd. 10E, Lts. 64/67, 18º Andar, Sala 1806 – St. Central, Goiânia - GO, 74010-010</span></div>
+        </li>
+        <li>
+          <div class="icone"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+          <div><strong>Telefone / WhatsApp</strong><span><a href="https://wa.me/5562991856536" target="_blank" rel="noopener">(62) 99185-6536</a></span></div>
+        </li>
+        <li>
+          <div class="icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div><strong>Horário de atendimento</strong><span>Das 7h às 22h, mediante agendamento</span></div>
+        </li>
+      </ul>
+      <a href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20Jozelia!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn">Agendar pelo WhatsApp</a>
+    </div>
+    <div class="mapa revelar">
+      <iframe src="https://www.google.com/maps?q=Edif%C3%ADcio%20MinasBank%2C%20Av.%20Goi%C3%A1s%2C%20606%2C%20Setor%20Central%2C%20Goi%C3%A2nia%20-%20GO%2C%2074010-010&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa – Essencial Psicologia"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA final -->
+<section class="cta">
+  <div class="container revelar">
+    <h2>Dê o primeiro passo em direção à sua saúde mental</h2>
+    <p>Atendimento em ambiente acolhedor, seguro e sigiloso, no Setor Central de Goiânia. Agende sua consulta e comece hoje o seu processo de cuidado.</p>
+    <a href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20Jozelia!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn">Agendar consulta</a>
+  </div>
+</section>
+
+<!-- Rodapé -->
+<footer>
+  <div class="container">
+    <div class="rodape-grade">
+      <div>
+        <div class="logo"><strong>Jozelia Sales Pimentel</strong><span>Essencial Psicologia</span></div>
+        <p style="margin-top:14px;opacity:.85">Psicóloga – CRP 09/4407<br>Terapia Cognitivo-Comportamental</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5562991856536" target="_blank" rel="noopener">(62) 99185-6536</a></li>
+          <li><a href="https://www.instagram.com/jozeliasalespimentel/" target="_blank" rel="noopener">@jozeliasalespimentel</a></li>
+          <li>Das 7h às 22h</li>
+          <li>Setor Central, Goiânia - GO</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="ano"></span> Jozelia Sales Pimentel – Essencial Psicologia. Todos os direitos reservados.</span>
+      <span>Site desenvolvido por Guilherme</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a href="https://wa.me/5562991856536?text=Ol%C3%A1%2C%20Jozelia!%20Gostaria%20de%20agendar%20uma%20consulta." class="whats-flutuante" target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6c1.8 1 3.8 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.5z"/></svg>
+</a>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  // Fecha o menu mobile ao clicar num link
+  document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => document.querySelector('nav').classList.remove('aberto')));
+  // Animação ao rolar
+  const obs = new IntersectionObserver(entradas => {
+    entradas.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.revelar').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
